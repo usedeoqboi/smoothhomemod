@@ -65,14 +65,7 @@ public class HomeScreen extends Screen {
     @Override
     public void extractBackground(GuiGraphicsExtractor g, int mouseX, int mouseY, float delta) {
         if (start == 0) start = System.currentTimeMillis();
-        long time = System.currentTimeMillis() - start;
-        g.fillGradient(0, 0, width, height, 0xFF0B1026, 0xFF2A1B4A);
-        for (int i = 0; i < 70; i++) {
-            int x = (int) ((i * 97 + time * (1 + i % 3) / 90) % (width + 4)) - 2;
-            int y = (i * 53) % Math.max(1, height);
-            int size = 1 + i % 2;
-            g.fill(x, y, x + size, y + size, 0x66FFFFFF);
-        }
+        Backdrop.draw(g, width, height);
     }
 
     @Override
