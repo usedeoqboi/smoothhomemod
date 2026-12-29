@@ -45,7 +45,7 @@ public class HomeScreen extends Screen {
         add("Multiplayer", GLOBE, cx + 4, top, 130, 84, 0xFF60A5FA, true,
                 () -> minecraft.gui.setScreen(new JoinMultiplayerScreen(this)));
         add("Settings", GEAR, cx - 134, top + 92, 130, 26, 0xFFC084FC, false,
-                () -> minecraft.gui.setScreen(new OptionsScreen(this, minecraft.options)));
+                () -> minecraft.gui.setScreen(new OptionsScreen(this, minecraft.options, false)));
         add("Quit Game", POWER, cx + 4, top + 92, 130, 26, 0xFFF87171, false,
                 () -> minecraft.stop());
     }
